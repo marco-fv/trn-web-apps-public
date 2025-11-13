@@ -1,0 +1,15 @@
+query GetAddressXrpDeposits($address: [String]!, $limit: Int) {
+	xrplDeposits(query: { to_in: $address }, limit: $limit) {
+		createdAt
+		updatedAt
+		extrinsicId
+		to
+		from
+		status
+		xrplHash
+		xrpValue {
+			amount
+			tokenName
+		}
+	}
+}

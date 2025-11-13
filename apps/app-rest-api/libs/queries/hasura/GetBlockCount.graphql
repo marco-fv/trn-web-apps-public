@@ -1,0 +1,9 @@
+query GetBlockCount {
+	archive {
+		block_aggregate {
+			aggregate {
+				count
+			}
+		}
+	}
+}

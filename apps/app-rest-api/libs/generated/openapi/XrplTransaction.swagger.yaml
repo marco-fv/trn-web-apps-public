@@ -1,0 +1,116 @@
+openapi: 3.0.0
+info:
+  title: Converted from XrplTransaction.swagger.yaml with typeconv
+  version: '1'
+  x-id: XrplTransaction.swagger.yaml
+  x-comment: >-
+    Generated from libs/models/XrplTransaction.ts by core-types-json-schema
+    (https://github.com/grantila/core-types-json-schema) on behalf of typeconv
+    (https://github.com/grantila/typeconv)
+paths: {}
+components:
+  schemas:
+    XrplTransaction:
+      anyOf:
+        - $ref: '#/components/schemas/XrplDeposit'
+          title: XrplTransaction
+        - $ref: '#/components/schemas/XrplWithdrawal'
+          title: XrplTransaction
+      title: XrplTransaction
+    XrplDeposit:
+      properties:
+        createdAt:
+          title: XrplDeposit.createdAt
+          type: string
+        updatedAt:
+          title: XrplDeposit.updatedAt
+          type: string
+        to:
+          title: XrplDeposit.to
+          type: string
+        from:
+          title: XrplDeposit.from
+          type: string
+        status:
+          title: XrplDeposit.status
+          type: string
+        extrinsicId:
+          title: XrplDeposit.extrinsicId
+          type: string
+        xrplHash:
+          title: XrplDeposit.xrplHash
+          type: string
+        xrpValue:
+          properties:
+            amount:
+              title: XrplDeposit.xrpValue.amount
+              type: string
+            tokenName:
+              title: XrplDeposit.xrpValue.tokenName
+              type: string
+          required:
+            - amount
+            - tokenName
+          additionalProperties: false
+          title: XrplDeposit.xrpValue
+          type: object
+      required:
+        - createdAt
+        - updatedAt
+        - to
+        - from
+        - status
+        - xrpValue
+      additionalProperties: false
+      title: XrplDeposit
+      type: object
+    XrplWithdrawal:
+      properties:
+        createdAt:
+          title: XrplWithdrawal.createdAt
+          type: string
+        updatedAt:
+          title: XrplWithdrawal.updatedAt
+          type: string
+        to:
+          title: XrplWithdrawal.to
+          type: string
+        from:
+          title: XrplWithdrawal.from
+          type: string
+        status:
+          title: XrplWithdrawal.status
+          type: string
+        extrinsicId:
+          title: XrplWithdrawal.extrinsicId
+          type: string
+        eventId:
+          title: XrplWithdrawal.eventId
+          type: string
+        xrplHash:
+          title: XrplWithdrawal.xrplHash
+          type: string
+        xrpValue:
+          properties:
+            amount:
+              title: XrplWithdrawal.xrpValue.amount
+              type: string
+            tokenName:
+              title: XrplWithdrawal.xrpValue.tokenName
+              type: string
+          required:
+            - amount
+            - tokenName
+          additionalProperties: false
+          title: XrplWithdrawal.xrpValue
+          type: object
+      required:
+        - createdAt
+        - updatedAt
+        - to
+        - from
+        - status
+        - xrpValue
+      additionalProperties: false
+      title: XrplWithdrawal
+      type: object

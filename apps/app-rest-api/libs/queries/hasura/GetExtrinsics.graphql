@@ -1,0 +1,24 @@
+query GetExtrinsics($limit: Int!, $offset: Int) {
+	archive {
+		extrinsic(
+			limit: $limit
+			offset: $offset
+			order_by: { id: desc }
+			where: { calls: { name: { _neq: "Timestamp.set" } } }
+		) {
+			id
+			hash
+			success
+			calls {
+				name
+			}
+			events {
+				name
+			}
+			block {
+				height
+				timestamp
+			}
+		}
+	}
+}

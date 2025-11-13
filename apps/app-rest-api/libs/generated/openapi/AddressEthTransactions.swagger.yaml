@@ -1,0 +1,176 @@
+openapi: 3.0.0
+info:
+  title: Converted from AddressEthTransactions.swagger.yaml with typeconv
+  version: '1'
+  x-id: AddressEthTransactions.swagger.yaml
+  x-comment: >-
+    Generated from libs/models/AddressEthTransactions.ts by
+    core-types-json-schema (https://github.com/grantila/core-types-json-schema)
+    on behalf of typeconv (https://github.com/grantila/typeconv)
+paths: {}
+components:
+  schemas:
+    AddressEthTransactions:
+      properties:
+        ethDeposits:
+          items:
+            properties:
+              createdAt:
+                title: createdAt
+                type: string
+              updatedAt:
+                title: updatedAt
+                type: string
+              ethHash:
+                title: ethHash
+                type: string
+              extrinsicId:
+                title: extrinsicId
+                type: string
+              status:
+                title: status
+                type: string
+              ethValue:
+                properties:
+                  amount:
+                    title: ethValue.amount
+                    type: string
+                  tokenAddress:
+                    title: ethValue.tokenAddress
+                    type: string
+                required:
+                  - amount
+                  - tokenAddress
+                additionalProperties: false
+                title: ethValue
+                type: object
+              erc20Value:
+                properties:
+                  amount:
+                    title: erc20Value.amount
+                    type: string
+                  tokenAddress:
+                    title: erc20Value.tokenAddress
+                    type: string
+                required:
+                  - amount
+                  - tokenAddress
+                additionalProperties: false
+                title: erc20Value
+                type: object
+              erc721Value:
+                items:
+                  properties:
+                    tokenAddress:
+                      title: tokenAddress
+                      type: string
+                    tokenIds:
+                      items:
+                        type: string
+                      title: tokenIds
+                      type: array
+                  required:
+                    - tokenAddress
+                    - tokenIds
+                  additionalProperties: false
+                  type: object
+                title: erc721Value
+                type: array
+            required:
+              - createdAt
+              - updatedAt
+              - status
+            additionalProperties: false
+            type: object
+          title: AddressEthTransactions.ethDeposits
+          type: array
+        ethWithdrawals:
+          items:
+            properties:
+              createdAt:
+                title: createdAt
+                type: string
+              updatedAt:
+                title: updatedAt
+                type: string
+              extrinsicId:
+                title: extrinsicId
+                type: string
+              status:
+                title: status
+                type: string
+              ethValue:
+                properties:
+                  amount:
+                    title: ethValue.amount
+                    type: string
+                  tokenAddress:
+                    title: ethValue.tokenAddress
+                    type: string
+                required:
+                  - amount
+                  - tokenAddress
+                additionalProperties: false
+                title: ethValue
+                type: object
+              erc20Value:
+                properties:
+                  amount:
+                    title: erc20Value.amount
+                    type: string
+                  tokenAddress:
+                    title: erc20Value.tokenAddress
+                    type: string
+                required:
+                  - amount
+                  - tokenAddress
+                additionalProperties: false
+                title: erc20Value
+                type: object
+              erc721Value:
+                items:
+                  properties:
+                    tokenAddress:
+                      title: tokenAddress
+                      type: string
+                    tokenIds:
+                      items:
+                        type: string
+                      title: tokenIds
+                      type: array
+                  required:
+                    - tokenAddress
+                    - tokenIds
+                  additionalProperties: false
+                  type: object
+                title: erc721Value
+                type: array
+              eventInfo:
+                properties:
+                  source:
+                    title: eventInfo.source
+                    type: string
+                  message:
+                    title: eventInfo.message
+                    type: string
+                  destination:
+                    title: eventInfo.destination
+                    type: string
+                required:
+                  - source
+                  - message
+                  - destination
+                additionalProperties: false
+                title: eventInfo
+                type: object
+            required:
+              - createdAt
+              - updatedAt
+              - status
+            additionalProperties: false
+            type: object
+          title: AddressEthTransactions.ethWithdrawals
+          type: array
+      additionalProperties: false
+      title: AddressEthTransactions
+      type: object

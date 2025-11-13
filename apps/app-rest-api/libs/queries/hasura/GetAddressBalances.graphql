@@ -1,0 +1,12 @@
+query GetAddressBalances($address: String!) {
+	balances {
+		account(where: { id: { _ilike: $address } }) {
+			id
+			free
+			total
+			reserved
+			assets
+			updated_at
+		}
+	}
+}

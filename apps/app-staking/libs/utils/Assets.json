@@ -1,0 +1,77 @@
+[
+  {
+    "symbol": "ROOT",
+    "decimals": 6,
+    "assetId": 1,
+    "mainnet": true
+  },
+
+  {
+    "symbol": "ROOT",
+    "decimals": 6,
+    "assetId": 1,
+    "mainnet": false
+  },
+
+  {
+    "symbol": "XRP",
+    "decimals": 6,
+    "assetId": 2,
+    "mainnet": true
+  },
+
+  {
+    "symbol": "XRP",
+    "decimals": 6,
+    "assetId": 2,
+    "mainnet": false
+  },
+
+  {
+    "symbol": "ETH",
+    "address": "0x0000000000000000000000000000000000000000",
+    "decimals": 18,
+    "assetId": 1124,
+    "mainnet": true
+  },
+
+  {
+    "symbol": "ETH",
+    "address": "0x0000000000000000000000000000000000000000",
+    "decimals": 18,
+    "assetId": 1124,
+    "mainnet": false
+  },
+
+  {
+    "symbol": "SYLO",
+    "address": "0xf293d23bf2cdc05411ca0eddd588eb1977e8dcd4",
+    "decimals": 18,
+    "assetId": 2148,
+    "mainnet": true
+  },
+
+  {
+    "symbol": "SYLO",
+    "address": "0x147dE5ddE61c38A5289a398B7bC096DF88E6251F",
+    "decimals": 18,
+    "assetId": 3172,
+    "mainnet": false
+  },
+
+  {
+    "symbol": "ASTO",
+    "address": "0x823556202e86763853b40e9cDE725f412e294689",
+    "decimals": 18,
+    "assetId": 4196,
+    "mainnet": true
+  },
+
+  {
+    "symbol": "ASTO",
+    "address": "0xBdc58b286D0e7d433bBcC84a2b7c35f43212EC6C",
+    "decimals": 18,
+    "assetId": 17508,
+    "mainnet": false
+  }
+]

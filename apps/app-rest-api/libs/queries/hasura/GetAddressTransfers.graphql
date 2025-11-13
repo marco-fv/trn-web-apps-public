@@ -1,0 +1,21 @@
+query GetAddressTransfers($offset: Int, $limit: Int, $address: String!) {
+	balances {
+		transfer(
+			limit: $limit
+			offset: $offset
+			order_by: { id: desc }
+			where: {
+				status: { _eq: "TRANSFERRED" }
+				_or: [{ to_id: { _ilike: $address } }, { from_id: { _ilike: $address } }]
+			}
+		) {
+			id
+			timestamp
+			block_number
+			amount
+			asset_id
+			to_id
+			from_id
+		}
+	}
+}

@@ -1,0 +1,174 @@
+openapi: 3.0.0
+info:
+  title: Converted from EthTransaction.swagger.yaml with typeconv
+  version: '1'
+  x-id: EthTransaction.swagger.yaml
+  x-comment: >-
+    Generated from libs/models/EthTransaction.ts by core-types-json-schema
+    (https://github.com/grantila/core-types-json-schema) on behalf of typeconv
+    (https://github.com/grantila/typeconv)
+paths: {}
+components:
+  schemas:
+    EthTransaction:
+      anyOf:
+        - $ref: '#/components/schemas/EthDeposit'
+          title: EthTransaction
+        - $ref: '#/components/schemas/EthWithdrawal'
+          title: EthTransaction
+      title: EthTransaction
+    EthDeposit:
+      properties:
+        createdAt:
+          title: EthDeposit.createdAt
+          type: string
+        updatedAt:
+          title: EthDeposit.updatedAt
+          type: string
+        ethHash:
+          title: EthDeposit.ethHash
+          type: string
+        extrinsicId:
+          title: EthDeposit.extrinsicId
+          type: string
+        status:
+          title: EthDeposit.status
+          type: string
+        ethValue:
+          properties:
+            amount:
+              title: EthDeposit.ethValue.amount
+              type: string
+            tokenAddress:
+              title: EthDeposit.ethValue.tokenAddress
+              type: string
+          required:
+            - amount
+            - tokenAddress
+          additionalProperties: false
+          title: EthDeposit.ethValue
+          type: object
+        erc20Value:
+          properties:
+            amount:
+              title: EthDeposit.erc20Value.amount
+              type: string
+            tokenAddress:
+              title: EthDeposit.erc20Value.tokenAddress
+              type: string
+          required:
+            - amount
+            - tokenAddress
+          additionalProperties: false
+          title: EthDeposit.erc20Value
+          type: object
+        erc721Value:
+          items:
+            properties:
+              tokenAddress:
+                title: tokenAddress
+                type: string
+              tokenIds:
+                items:
+                  type: string
+                title: tokenIds
+                type: array
+            required:
+              - tokenAddress
+              - tokenIds
+            additionalProperties: false
+            type: object
+          title: EthDeposit.erc721Value
+          type: array
+      required:
+        - createdAt
+        - updatedAt
+        - status
+      additionalProperties: false
+      title: EthDeposit
+      type: object
+    EthWithdrawal:
+      properties:
+        createdAt:
+          title: EthWithdrawal.createdAt
+          type: string
+        updatedAt:
+          title: EthWithdrawal.updatedAt
+          type: string
+        extrinsicId:
+          title: EthWithdrawal.extrinsicId
+          type: string
+        status:
+          title: EthWithdrawal.status
+          type: string
+        ethValue:
+          properties:
+            amount:
+              title: EthWithdrawal.ethValue.amount
+              type: string
+            tokenAddress:
+              title: EthWithdrawal.ethValue.tokenAddress
+              type: string
+          required:
+            - amount
+            - tokenAddress
+          additionalProperties: false
+          title: EthWithdrawal.ethValue
+          type: object
+        erc20Value:
+          properties:
+            amount:
+              title: EthWithdrawal.erc20Value.amount
+              type: string
+            tokenAddress:
+              title: EthWithdrawal.erc20Value.tokenAddress
+              type: string
+          required:
+            - amount
+            - tokenAddress
+          additionalProperties: false
+          title: EthWithdrawal.erc20Value
+          type: object
+        erc721Value:
+          items:
+            properties:
+              tokenAddress:
+                title: tokenAddress
+                type: string
+              tokenIds:
+                items:
+                  type: string
+                title: tokenIds
+                type: array
+            required:
+              - tokenAddress
+              - tokenIds
+            additionalProperties: false
+            type: object
+          title: EthWithdrawal.erc721Value
+          type: array
+        eventInfo:
+          properties:
+            source:
+              title: EthWithdrawal.eventInfo.source
+              type: string
+            message:
+              title: EthWithdrawal.eventInfo.message
+              type: string
+            destination:
+              title: EthWithdrawal.eventInfo.destination
+              type: string
+          required:
+            - source
+            - message
+            - destination
+          additionalProperties: false
+          title: EthWithdrawal.eventInfo
+          type: object
+      required:
+        - createdAt
+        - updatedAt
+        - status
+      additionalProperties: false
+      title: EthWithdrawal
+      type: object

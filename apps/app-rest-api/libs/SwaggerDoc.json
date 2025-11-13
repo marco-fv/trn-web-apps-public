@@ -1,0 +1,17 @@
+{
+  "apiFolder": "pages/api/v1",
+  "schemaFolders": ["libs/generated"],
+  "definition": {
+    "openapi": "3.0.0",
+    "info": {
+      "version": "1.0.0",
+      "title": "The Root Network REST API",
+      "description": "Query The Root Network",
+      "x-logo": {
+        "url": "/trn-logo.svg",
+        "altText": "The Root Network",
+        "backgroundColor": "#000000"
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+query GetXrpTxByExtrinsicId($extrinsicId: String!) {
+	xrplDeposits(query: { extrinsicId: $extrinsicId }) {
+		createdAt
+		updatedAt
+		extrinsicId
+		to
+		from
+		status
+		xrplHash
+		xrpValue {
+			amount
+			tokenName
+		}
+	}
+
+	xrplWithdrawals(query: { extrinsicId: $extrinsicId }) {
+		createdAt
+		updatedAt
+		eventId
+		extrinsicId
+		to
+		from
+		status
+		xrplHash
+		xrpValue {
+			amount
+			tokenName
+		}
+	}
+}

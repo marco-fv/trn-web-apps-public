@@ -1,0 +1,16 @@
+query GetAddressXrpWithdrawals($address: [String]!, $limit: Int) {
+	xrplWithdrawals(query: { from_in: $address }, limit: $limit) {
+		createdAt
+		updatedAt
+		eventId
+		extrinsicId
+		to
+		from
+		status
+		xrplHash
+		xrpValue {
+			amount
+			tokenName
+		}
+	}
+}

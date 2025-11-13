@@ -1,0 +1,22 @@
+openapi: 3.0.0
+info:
+  title: Converted from Error.swagger.yaml with typeconv
+  version: '1'
+  x-id: Error.swagger.yaml
+  x-comment: >-
+    Generated from libs/models/Error.ts by core-types-json-schema
+    (https://github.com/grantila/core-types-json-schema) on behalf of typeconv
+    (https://github.com/grantila/typeconv)
+paths: {}
+components:
+  schemas:
+    Error:
+      properties:
+        message:
+          title: Error.message
+          type: string
+      required:
+        - message
+      additionalProperties: false
+      title: Error
+      type: object

@@ -1,0 +1,64 @@
+openapi: 3.0.0
+info:
+  title: Converted from Balances.swagger.yaml with typeconv
+  version: '1'
+  x-id: Balances.swagger.yaml
+  x-comment: >-
+    Generated from libs/models/Balances.ts by core-types-json-schema
+    (https://github.com/grantila/core-types-json-schema) on behalf of typeconv
+    (https://github.com/grantila/typeconv)
+paths: {}
+components:
+  schemas:
+    Balances:
+      properties:
+        balances:
+          items:
+            properties:
+              id:
+                title: id
+                type: string
+              free:
+                title: free
+                type: number
+              total:
+                title: total
+                type: number
+              reserved:
+                title: reserved
+                type: number
+              updated_at:
+                title: updated_at
+                type: number
+              assets:
+                properties:
+                  assetId:
+                    title: assets.assetId
+                    type: string
+                  balance:
+                    title: assets.balance
+                    type: string
+                required:
+                  - assetId
+                  - balance
+                additionalProperties: false
+                title: assets
+                type: object
+            required:
+              - id
+              - free
+              - total
+              - reserved
+              - updated_at
+            additionalProperties: false
+            type: object
+          title: Balances.balances
+          type: array
+        balanceCount:
+          title: Balances.balanceCount
+          type: number
+      required:
+        - balances
+      additionalProperties: false
+      title: Balances
+      type: object

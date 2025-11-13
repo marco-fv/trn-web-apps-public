@@ -1,0 +1,18 @@
+query GetTransfers($offset: Int, $limit: Int) {
+	balances {
+		transfer(
+			limit: $limit
+			offset: $offset
+			order_by: { id: desc }
+			where: { status: { _eq: "TRANSFERRED" } }
+		) {
+			id
+			timestamp
+			block_number
+			amount
+			asset_id
+			to_id
+			from_id
+		}
+	}
+}

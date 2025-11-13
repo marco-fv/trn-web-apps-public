@@ -1,0 +1,30 @@
+query GetXrpTxByXrplHash($xrplHash: String!) {
+	xrplDeposits(query: { xrplHash: $xrplHash }) {
+		createdAt
+		updatedAt
+		extrinsicId
+		to
+		from
+		status
+		xrplHash
+		xrpValue {
+			amount
+			tokenName
+		}
+	}
+
+	xrplWithdrawals(query: { xrplHash: $xrplHash }) {
+		createdAt
+		updatedAt
+		eventId
+		extrinsicId
+		to
+		from
+		status
+		xrplHash
+		xrpValue {
+			amount
+			tokenName
+		}
+	}
+}

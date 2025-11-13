@@ -1,0 +1,66 @@
+openapi: 3.0.0
+info:
+  title: Converted from Blocks.swagger.yaml with typeconv
+  version: '1'
+  x-id: Blocks.swagger.yaml
+  x-comment: >-
+    Generated from libs/models/Blocks.ts by core-types-json-schema
+    (https://github.com/grantila/core-types-json-schema) on behalf of typeconv
+    (https://github.com/grantila/typeconv)
+paths: {}
+components:
+  schemas:
+    Blocks:
+      properties:
+        blocks:
+          items:
+            properties:
+              id:
+                title: id
+                type: string
+              hash:
+                title: hash
+                type: string
+              height:
+                title: height
+                type: number
+              timestamp:
+                title: timestamp
+                type: string
+              validator:
+                title: validator
+                type: string
+              state_root:
+                title: state_root
+                type: string
+              spec_id:
+                title: spec_id
+                type: string
+              parent_hash:
+                title: parent_hash
+                type: string
+              extrinsics_root:
+                title: extrinsics_root
+                type: string
+            required:
+              - id
+              - hash
+              - height
+              - timestamp
+              - validator
+              - state_root
+              - spec_id
+              - parent_hash
+              - extrinsics_root
+            additionalProperties: false
+            type: object
+          title: Blocks.blocks
+          type: array
+        blockCount:
+          title: Blocks.blockCount
+          type: number
+      required:
+        - blocks
+      additionalProperties: false
+      title: Blocks
+      type: object

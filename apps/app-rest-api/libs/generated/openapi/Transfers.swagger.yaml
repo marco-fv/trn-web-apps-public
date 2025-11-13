@@ -1,0 +1,56 @@
+openapi: 3.0.0
+info:
+  title: Converted from Transfers.swagger.yaml with typeconv
+  version: '1'
+  x-id: Transfers.swagger.yaml
+  x-comment: >-
+    Generated from libs/models/Transfers.ts by core-types-json-schema
+    (https://github.com/grantila/core-types-json-schema) on behalf of typeconv
+    (https://github.com/grantila/typeconv)
+paths: {}
+components:
+  schemas:
+    Transfers:
+      properties:
+        transfers:
+          items:
+            properties:
+              id:
+                title: id
+                type: string
+              timestamp:
+                title: timestamp
+                type: string
+              block_number:
+                title: block_number
+                type: number
+              amount:
+                title: amount
+                type: number
+              asset_id:
+                title: asset_id
+                type: string
+              to_id:
+                title: to_id
+                type: string
+              from_id:
+                title: from_id
+                type: string
+            required:
+              - id
+              - timestamp
+              - block_number
+              - amount
+              - asset_id
+            additionalProperties: false
+            type: object
+          title: Transfers.transfers
+          type: array
+        transferCount:
+          title: Transfers.transferCount
+          type: number
+      required:
+        - transfers
+      additionalProperties: false
+      title: Transfers
+      type: object

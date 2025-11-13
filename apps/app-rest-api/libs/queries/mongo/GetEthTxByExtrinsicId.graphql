@@ -1,0 +1,46 @@
+query GetEthTxByExtrinsicId($extrinsicId: String!) {
+	ethDeposits(query: { extrinsicId: $extrinsicId }) {
+		createdAt
+		ethHash
+		extrinsicId
+		status
+		updatedAt
+		ethValue {
+			amount
+			tokenAddress
+		}
+		erc20Value {
+			amount
+			tokenAddress
+		}
+		erc721Value {
+			tokenIds
+			tokenAddress
+		}
+	}
+
+	ethWithdrawals(query: { extrinsicId: $extrinsicId }) {
+		createdAt
+		extrinsicId
+		status
+		ethHash
+		updatedAt
+		ethValue {
+			amount
+			tokenAddress
+		}
+		erc20Value {
+			amount
+			tokenAddress
+		}
+		erc721Value {
+			tokenIds
+			tokenAddress
+		}
+		eventInfo {
+			source
+			message
+			destination
+		}
+	}
+}

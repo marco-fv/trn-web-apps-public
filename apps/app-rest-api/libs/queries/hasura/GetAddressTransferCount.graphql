@@ -1,0 +1,14 @@
+query GetAddressTransferCount($address: String!) {
+	balances {
+		transfer_aggregate(
+			where: {
+				status: { _eq: "TRANSFERRED" }
+				_or: [{ to_id: { _ilike: $address } }, { from_id: { _ilike: $address } }]
+			}
+		) {
+			aggregate {
+				count
+			}
+		}
+	}
+}

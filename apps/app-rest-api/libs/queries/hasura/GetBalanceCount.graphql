@@ -1,0 +1,9 @@
+query GetBalanceCount {
+	balances {
+		account_aggregate {
+			aggregate {
+				count
+			}
+		}
+	}
+}

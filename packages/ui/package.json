@@ -1,0 +1,14 @@
+{
+  "name": "@trnwa/ui",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@headlessui/react": "^1.7.15",
+    "clsx": "^1.2.1",
+    "next": "^13.4.5",
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.26"
+  }
+}

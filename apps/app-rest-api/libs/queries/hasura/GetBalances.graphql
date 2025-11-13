@@ -1,0 +1,12 @@
+query GetBalances($limit: Int!, $offset: Int) {
+	balances {
+		account(limit: $limit, offset: $offset, order_by: { total: desc }) {
+			id
+			free
+			total
+			reserved
+			updated_at
+			assets
+		}
+	}
+}

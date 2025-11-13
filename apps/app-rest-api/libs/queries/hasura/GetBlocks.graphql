@@ -1,0 +1,15 @@
+query GetBlocks($limit: Int!, $offset: Int) {
+	archive {
+		block(limit: $limit, offset: $offset, order_by: { id: desc }) {
+			id
+			hash
+			height
+			timestamp
+			validator
+			state_root
+			spec_id
+			parent_hash
+			extrinsics_root
+		}
+	}
+}

@@ -1,0 +1,118 @@
+openapi: 3.0.0
+info:
+  title: Converted from AddressXrpTransactions.swagger.yaml with typeconv
+  version: '1'
+  x-id: AddressXrpTransactions.swagger.yaml
+  x-comment: >-
+    Generated from libs/models/AddressXrpTransactions.ts by
+    core-types-json-schema (https://github.com/grantila/core-types-json-schema)
+    on behalf of typeconv (https://github.com/grantila/typeconv)
+paths: {}
+components:
+  schemas:
+    AddressXrpTransactions:
+      properties:
+        xrplDeposits:
+          items:
+            properties:
+              createdAt:
+                title: createdAt
+                type: string
+              updatedAt:
+                title: updatedAt
+                type: string
+              to:
+                title: to
+                type: string
+              from:
+                title: from
+                type: string
+              status:
+                title: status
+                type: string
+              extrinsicId:
+                title: extrinsicId
+                type: string
+              xrplHash:
+                title: xrplHash
+                type: string
+              xrpValue:
+                properties:
+                  amount:
+                    title: xrpValue.amount
+                    type: string
+                  tokenName:
+                    title: xrpValue.tokenName
+                    type: string
+                required:
+                  - amount
+                  - tokenName
+                additionalProperties: false
+                title: xrpValue
+                type: object
+            required:
+              - createdAt
+              - updatedAt
+              - to
+              - from
+              - status
+              - xrpValue
+            additionalProperties: false
+            type: object
+          title: AddressXrpTransactions.xrplDeposits
+          type: array
+        xrplWithdrawals:
+          items:
+            properties:
+              createdAt:
+                title: createdAt
+                type: string
+              updatedAt:
+                title: updatedAt
+                type: string
+              to:
+                title: to
+                type: string
+              from:
+                title: from
+                type: string
+              status:
+                title: status
+                type: string
+              extrinsicId:
+                title: extrinsicId
+                type: string
+              eventId:
+                title: eventId
+                type: string
+              xrplHash:
+                title: xrplHash
+                type: string
+              xrpValue:
+                properties:
+                  amount:
+                    title: xrpValue.amount
+                    type: string
+                  tokenName:
+                    title: xrpValue.tokenName
+                    type: string
+                required:
+                  - amount
+                  - tokenName
+                additionalProperties: false
+                title: xrpValue
+                type: object
+            required:
+              - createdAt
+              - updatedAt
+              - to
+              - from
+              - status
+              - xrpValue
+            additionalProperties: false
+            type: object
+          title: AddressXrpTransactions.xrplWithdrawals
+          type: array
+      additionalProperties: false
+      title: AddressXrpTransactions
+      type: object

@@ -1,0 +1,52 @@
+openapi: 3.0.0
+info:
+  title: Converted from AddressBalances.swagger.yaml with typeconv
+  version: '1'
+  x-id: AddressBalances.swagger.yaml
+  x-comment: >-
+    Generated from libs/models/AddressBalances.ts by core-types-json-schema
+    (https://github.com/grantila/core-types-json-schema) on behalf of typeconv
+    (https://github.com/grantila/typeconv)
+paths: {}
+components:
+  schemas:
+    AddressBalances:
+      properties:
+        id:
+          title: AddressBalances.id
+          type: string
+        free:
+          title: AddressBalances.free
+          type: number
+        total:
+          title: AddressBalances.total
+          type: number
+        reserved:
+          title: AddressBalances.reserved
+          type: number
+        updated_at:
+          title: AddressBalances.updated_at
+          type: number
+        assets:
+          properties:
+            assetId:
+              title: AddressBalances.assets.assetId
+              type: string
+            balance:
+              title: AddressBalances.assets.balance
+              type: string
+          required:
+            - assetId
+            - balance
+          additionalProperties: false
+          title: AddressBalances.assets
+          type: object
+      required:
+        - id
+        - free
+        - total
+        - reserved
+        - updated_at
+      additionalProperties: false
+      title: AddressBalances
+      type: object

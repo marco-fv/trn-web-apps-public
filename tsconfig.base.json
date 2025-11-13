@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "es5",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "baseUrl": ".",
+    "paths": {
+      "@trnwa/faucet/*": ["./apps/app-faucet/*"],
+      "@trnwa/hub/*": ["./apps/app-hub/*"],
+      "@trnwa/rest-api/*": ["./apps/app-rest-api/*"],
+      "@trnwa/staking/*": ["./apps/app-staking/*"],
+      "@trnwa/assets/*": ["./packages/assets/src/*"],
+      "@trnwa/libs/*": ["./packages/libs/src/*"],
+      "@trnwa/ui/*": ["./packages/ui/src/*"]
+    }
+  },
+  "exclude": ["node_modules"]
+}

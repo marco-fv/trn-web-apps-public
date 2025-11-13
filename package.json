@@ -1,0 +1,40 @@
+{
+  "name": "@futureverse/trnwa",
+  "repository": "git@github.com:futureversecom/trn-web-apps.git",
+  "license": "UNLICENSED",
+  "private": true,
+  "packageManager": "yarn@3.5.1",
+  "scripts": {
+    "format": "prettier --config .prettierrc.js --write .",
+    "lint": "eslint . --ext .ts --ext .tsx",
+    "app-faucet:run": "yarn workspace @trnwa/app-faucet run",
+    "app-hub:run": "yarn workspace @trnwa/app-hub run",
+    "app-rest-api:run": "yarn workspace @trnwa/app-rest-api run"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@trivago/prettier-plugin-sort-imports": "^4.0.0",
+    "@typescript-eslint/eslint-plugin": "^5.48.1",
+    "@typescript-eslint/parser": "^5.48.1",
+    "eslint": "^8.31.0",
+    "eslint-config-prettier": "^8.6.0",
+    "eslint-plugin-prettier": "^4.2.1",
+    "prettier": "^2.8.2",
+    "prettier-plugin-tailwindcss": "^0.2.1",
+    "typescript": "^5.7.3",
+    "viem": "2.x"
+  },
+  "resolutions": {
+    "lodash": "4.17.21",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "dependencies": {
+    "@heroicons/react": "^2.2.0",
+    "envalid": "^7.3.1",
+    "viem": "2.x"
+  }
+}

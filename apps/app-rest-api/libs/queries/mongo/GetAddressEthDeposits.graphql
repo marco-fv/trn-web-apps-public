@@ -1,0 +1,21 @@
+query GetAddressEthDeposits($address: [String]!, $limit: Int) {
+	ethDeposits(query: { to_in: $address }, limit: $limit, sortBy: CREATEDAT_DESC) {
+		createdAt
+		ethHash
+		extrinsicId
+		status
+		updatedAt
+		ethValue {
+			amount
+			tokenAddress
+		}
+		erc20Value {
+			amount
+			tokenAddress
+		}
+		erc721Value {
+			tokenIds
+			tokenAddress
+		}
+	}
+}

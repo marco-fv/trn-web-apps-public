@@ -1,0 +1,84 @@
+openapi: 3.0.0
+info:
+  title: Converted from Extrinsics.swagger.yaml with typeconv
+  version: '1'
+  x-id: Extrinsics.swagger.yaml
+  x-comment: >-
+    Generated from libs/models/Extrinsics.ts by core-types-json-schema
+    (https://github.com/grantila/core-types-json-schema) on behalf of typeconv
+    (https://github.com/grantila/typeconv)
+paths: {}
+components:
+  schemas:
+    Extrinsics:
+      properties:
+        extrinsics:
+          items:
+            properties:
+              id:
+                title: id
+                type: string
+              hash:
+                title: hash
+                type: string
+              success:
+                title: success
+                type: boolean
+              calls:
+                items:
+                  properties:
+                    name:
+                      title: name
+                      type: string
+                  required:
+                    - name
+                  additionalProperties: false
+                  type: object
+                title: calls
+                type: array
+              events:
+                items:
+                  properties:
+                    name:
+                      title: name
+                      type: string
+                  required:
+                    - name
+                  additionalProperties: false
+                  type: object
+                title: events
+                type: array
+              block:
+                properties:
+                  height:
+                    title: block.height
+                    type: number
+                  timestamp:
+                    title: block.timestamp
+                    type: string
+                required:
+                  - height
+                  - timestamp
+                additionalProperties: false
+                title: block
+                type: object
+            required:
+              - id
+              - hash
+              - success
+              - calls
+              - events
+              - block
+            additionalProperties: false
+            type: object
+          title: Extrinsics.extrinsics
+          type: array
+        extrinsicCount:
+          title: Extrinsics.extrinsicCount
+          type: number
+      required:
+        - extrinsics
+        - extrinsicCount
+      additionalProperties: false
+      title: Extrinsics
+      type: object

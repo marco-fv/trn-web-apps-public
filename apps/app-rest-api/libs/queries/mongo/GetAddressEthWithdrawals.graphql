@@ -1,0 +1,26 @@
+query GetAddressEthWithdrawals($address: [String]!, $limit: Int) {
+	ethWithdrawals(query: { from_in: $address }, limit: $limit, sortBy: CREATEDAT_DESC) {
+		createdAt
+		updatedAt
+		ethHash
+		extrinsicId
+		status
+		ethValue {
+			amount
+			tokenAddress
+		}
+		erc20Value {
+			amount
+			tokenAddress
+		}
+		erc721Value {
+			tokenIds
+			tokenAddress
+		}
+		eventInfo {
+			source
+			message
+			destination
+		}
+	}
+}

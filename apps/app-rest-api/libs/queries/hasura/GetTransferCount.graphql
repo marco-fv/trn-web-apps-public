@@ -1,0 +1,9 @@
+query GetTransferCount {
+	balances {
+		transfer_aggregate(where: { status: { _eq: "TRANSFERRED" } }) {
+			aggregate {
+				count
+			}
+		}
+	}
+}

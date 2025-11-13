@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "public": false,
+  "git": {
+    "deploymentEnabled": false
+  },
+  "buildCommand": "yarn workspace @trnwa/app-faucet build",
+  "framework": "nextjs"
+}

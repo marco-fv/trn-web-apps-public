@@ -1,0 +1,46 @@
+query GetAddressEthTransactions($address: [String]!, $limit: Int) {
+	ethDeposits(query: { to_in: $address }, limit: $limit) {
+		createdAt
+		updatedAt
+		ethHash
+		extrinsicId
+		status
+		ethValue {
+			amount
+			tokenAddress
+		}
+		erc20Value {
+			amount
+			tokenAddress
+		}
+		erc721Value {
+			tokenIds
+			tokenAddress
+		}
+	}
+
+	ethWithdrawals(query: { from_in: $address }, limit: $limit) {
+		createdAt
+		updatedAt
+		ethHash
+		extrinsicId
+		status
+		ethValue {
+			amount
+			tokenAddress
+		}
+		erc20Value {
+			amount
+			tokenAddress
+		}
+		erc721Value {
+			tokenIds
+			tokenAddress
+		}
+		eventInfo {
+			source
+			message
+			destination
+		}
+	}
+}

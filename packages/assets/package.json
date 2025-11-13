@@ -1,0 +1,7 @@
+{
+  "name": "@trnwa/assets",
+  "version": "1.0.0",
+  "dependencies": {
+    "@next/font": "13.1.2"
+  }
+}
